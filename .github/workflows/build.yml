@@ -4,6 +4,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CI: true
+      WRANGLER_SEND_METRICS: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
